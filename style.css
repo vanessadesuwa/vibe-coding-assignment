@@ -13,6 +13,12 @@
   --radius-md: 8px;
 }
 
+/* * {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+} */
+
 body {
   font-family: system-ui, sans-serif;
   color: var(--text);
@@ -43,4 +49,148 @@ section {
 .btn:disabled {
   opacity: 0.5;
   cursor: not-allowed;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  max-width: 300px;
+}
+
+.field__label {
+  font-size: 14px;
+}
+
+.input {
+  padding: var(--space-md);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--secondary);
+  font-size: 14px;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.input--error {
+  border-color: var(--danger);
+}
+
+.field__error {
+  color: var(--danger);
+  font-size: 12px;
+}
+
+.card {
+  border: 1px solid var(--secondary);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  max-width: 320px;
+}
+
+.card__title {
+  margin-bottom: var(--space-sm);
+  font-size: 18px;
+}
+
+.card__text {
+  margin-bottom: var(--space-md);
+  font-size: 14px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.badge--primary {
+  background-color: var(--primary);
+  color: white;
+}
+
+.badge--secondary {
+  background: var(--secondary);
+  color: white;
+}
+
+.badge--danger {
+  background: var(--danger);
+  color: white;
+}
+
+.alert {
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-sm);
+  font-size: 14px;
+}
+
+.alert--success {
+  background: #ecfdf5;
+  color: #065f46;
+}
+
+.alert--error {
+  background: #fef2f2;
+  color: var(--danger);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-md);
+  border: 1px solid var(--secondary);
+  border-radius: var(--radius-md);
+}
+
+.navbar__brand {
+  font-weight: 600;
+}
+
+.navbar__links {
+  display: flex;
+  gap: var(--space-md);
+}
+
+.navbar__link {
+  text-decoration: none;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.navbar__link:hover {
+  color: var(--primary);
+}
+
+.modal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.5);
+  padding: var(--space-lg);
+}
+
+.modal__content {
+  background: var(--bg);
+  padding: var(--space-lg);
+  border-radius: var(--radius-md);
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+
+.modal__title {
+  margin-bottom: var(--space-sm);
+  font-size: 18px;
+}
+
+.modal__text {
+  margin-bottom: var(--space-md);
+  font-size: 14px;
 }

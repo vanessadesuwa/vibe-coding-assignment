@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <title>Mini Component Library</title>
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <h1>Mini Component Library</h1>
@@ -17,26 +17,78 @@
 
     <section>
       <h2>Inputs</h2>
+
+      <div class="field">
+        <label class="field__label">Email</label>
+        <input class="input" type="email" placeholder="you@example.com" />
+      </div>
+
+      <div class="field field--error">
+        <label class="field__label">Email</label>
+        <input
+          class="input input--error"
+          type="email"
+          placeholder="you@example.com"
+        />
+        <p class="field__error">Please enter a valid email address</p>
+      </div>
     </section>
 
     <section>
       <h2>Cards</h2>
+
+      <div class="card">
+        <h3 class="card__title">Card Title</h3>
+        <p class="card__text">
+          This is a simple card component used to group related content.
+        </p>
+        <button class="btn btn--primary">Action</button>
+      </div>
     </section>
 
     <section>
       <h2>Badges</h2>
+
+      <span class="badge badge--primary">Primary</span>
+      <span class="badge badge--secondary">Secondary</span>
+      <span class="badge badge--danger">Danger</span>
     </section>
 
     <section>
       <h2>Alerts</h2>
+
+      <div class="alert alert--success">This is a success alert.</div>
+
+      <div class="alert alert--error">This is an error alert.</div>
     </section>
 
     <section>
       <h2>Navbar</h2>
+
+      <nav class="navbar">
+        <div class="navbar__brand">MyApp</div>
+
+        <div class="navbar__links">
+          <a href="#" class="navbar__link">Home</a>
+          <a href="#" class="navbar__link">About</a>
+          <a href="#" class="navbar__link">Contact</a>
+        </div>
+      </nav>
     </section>
 
     <section>
       <h2>Modal</h2>
+
+      <div class="modal">
+        <div class="modal__content">
+          <h3 class="modal__title">Modal Title</h3>
+          <p class="modal__text">
+            This is a static modal showing how content can appear above the
+            page.
+          </p>
+          <button class="btn btn--secondary">Close</button>
+        </div>
+      </div>
     </section>
   </body>
 </html>
